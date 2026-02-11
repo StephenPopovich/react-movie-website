@@ -13,7 +13,6 @@
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -24,5 +23,8 @@ yarn-error.log*
 
 node_modules
 dist
-.env
 .DS_Store
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
